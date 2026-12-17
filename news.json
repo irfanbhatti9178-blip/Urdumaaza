@@ -1,6 +1,48 @@
 {
-  "updated": 1797459831,
+  "updated": 1797475026,
   "items": [
+    {
+      "title": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 3 ملزمان زخمی حالت میں گرفتار",
+      "link": "https://www.express.pk/story/2849839/karachi-police-encounters-in-various-parts-of-the-city-3-suspects-arrested-in-injured-condition-2849839",
+      "source": "ایکسپریس",
+      "color": "#E10600",
+      "date": "Thu, 17 Dec 26 02:18:10 +0500"
+    },
+    {
+      "title": "کراچی میں گھر کی سیمنٹ کی چادر باپ بیٹے پر آگری، دونوں زخمی",
+      "link": "https://www.express.pk/story/2849838/cement-sheet-of-house-falls-on-father-and-son-in-karachi-both-injured-2849838",
+      "source": "ایکسپریس",
+      "color": "#E10600",
+      "date": "Wed, 16 Dec 26 20:36:14 +0000"
+    },
+    {
+      "title": "کراچی، دکان پر نامعلوم ملزمان کی فائرنگ سے نوجوان قتل",
+      "link": "https://www.express.pk/story/2849837/karachi-youth-shot-dead-by-unknown-assailants-at-shop-2849837",
+      "source": "ایکسپریس",
+      "color": "#E10600",
+      "date": "Thu, 17 Dec 26 01:25:19 +0500"
+    },
+    {
+      "title": "کراچی، مختلف ٹریفک حادثات میں 2 افراد جاں بحق، ایک شدید زخمی",
+      "link": "https://www.express.pk/story/2849835/karachi-2-people-killed-one-critically-injured-in-various-traffic-accidents-2849835",
+      "source": "ایکسپریس",
+      "color": "#E10600",
+      "date": "Thu, 17 Dec 26 00:29:05 +0500"
+    },
+    {
+      "title": "کراچی، ملزم کو فرار کرانے کی جرم میں ہیڈ محرر اور ہیڈ کانسٹیبل کے خلاف مقدمہ درج",
+      "link": "https://www.express.pk/story/2849834/karachi-case-registered-against-head-muharrar-and-head-constable-for-helping-suspect-escape-2849834",
+      "source": "ایکسپریس",
+      "color": "#E10600",
+      "date": "Thu, 17 Dec 26 00:19:00 +0500"
+    },
+    {
+      "title": "دولت یا عہدہ نہیں، احترام خاندان اور دیانت داری انسانی ترجیحات میں سرفہرست، عالمی سروے",
+      "link": "https://www.express.pk/story/2849831/respect-for-family-and-integritynot-wealth-or-statustop-the-list-of-human-priorities-global-survey-finds-2849831",
+      "source": "ایکسپریس",
+      "color": "#E10600",
+      "date": "Wed, 16 Dec 26 17:21:43 +0000"
+    },
     {
       "title": "صوابی میں امن کی بحالی کا روڈ میپ",
       "link": "https://www.express.pk/story/2849829/swabi-mein-aman-ki-bahali-ka-roadmap-2849829",
@@ -28,48 +70,6 @@
       "source": "ایکسپریس",
       "color": "#E10600",
       "date": "Wed, 16 Dec 26 20:36:28 +0500"
-    },
-    {
-      "title": "50 ارب ڈالر کا حساب اور خطے کی بدلتی مساوات",
-      "link": "https://www.express.pk/story/2849825/50-arab-dollar-ka-hisaab-aur-khitte-ki-badalti-musawaat-2849825",
-      "source": "ایکسپریس",
-      "color": "#E10600",
-      "date": "Wed, 16 Dec 26 20:36:28 +0500"
-    },
-    {
-      "title": "تمہاری یاد کے زخم",
-      "link": "https://www.express.pk/story/2849824/tumhari-yaad-ke-zakhm-2849824",
-      "source": "ایکسپریس",
-      "color": "#E10600",
-      "date": "Wed, 16 Dec 26 20:36:25 +0500"
-    },
-    {
-      "title": "مشرقِ وسطیٰ میں جنگ اور انسانی المیہ",
-      "link": "https://www.express.pk/story/2849823/mashriq-e-wusta-mein-jang-aur-insani-almia-2849823",
-      "source": "ایکسپریس",
-      "color": "#E10600",
-      "date": "Wed, 16 Dec 26 20:31:55 +0500"
-    },
-    {
-      "title": "شام: اقوامِ متحدہ کی فیسلیٹی پر اسرائیل کی گولہ باری، چار امن اہلکار ہلاک",
-      "link": "https://www.express.pk/story/2849822/israeli-artillery-fire-kills-four-un-peacekeepers-2849822",
-      "source": "ایکسپریس",
-      "color": "#E10600",
-      "date": "Wed, 16 Dec 26 20:25:52 +0500"
-    },
-    {
-      "title": "روس اور یوکرین کے درمیان مسلسل دوسرے روز ایک ہزار قیدیوں کا تبادلہ",
-      "link": "https://www.express.pk/story/2849821/ukraine-and-russia-swap-1000-more-prisoners-2849821",
-      "source": "ایکسپریس",
-      "color": "#E10600",
-      "date": "Wed, 16 Dec 26 15:13:41 +0000"
-    },
-    {
-      "title": "کراچی، چھالیہ اسمگلر کی فائرنگ سے زخمی پولیس اہلکار دم توڑ گیا",
-      "link": "https://www.express.pk/story/2849820/karachi-police-officer-wounded-in-firing-by-betel-nut-smuggler-succumbs-to-injuries-2849820",
-      "source": "ایکسپریس",
-      "color": "#E10600",
-      "date": "Wed, 16 Dec 26 20:05:30 +0500"
     }
   ]
 }
